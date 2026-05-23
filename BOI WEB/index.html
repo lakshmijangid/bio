@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boi web page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #243042;
+            background: #f4f7fb;
+            padding: 32px 16px;
+        }
+
+        .page-title,
+        .profile-image,
+        .profile-card {
+            max-width: 760px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .page-title,
+        .section-title {
+            color: #16325c;
+            text-align: center;
+            margin: 0 0 18px;
+        }
+
+        .page-title {
+            font-size: 32px;
+        }
+
+        .section-title {
+            font-size: 28px;
+        }
+
+        .project-title {
+            color: #1f3b5c;
+            margin-bottom: 8px;
+        }
+
+        .profile-image {
+            display: block;
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 24px;
+            border-radius: 10px;
+            border:2px solid #ffffff;
+            box-shadow: 0 8px 24px rgba(22, 50, 92, 0.15);
+        }
+
+        .profile-card {
+            background: #ffffff;
+            padding: 28px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(22, 50, 92, 0.1);
+        }
+
+        .section {
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .info-row,
+        .skill-row,
+        .project-link {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .info-value,
+        .skill-value {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .project-anchor {
+            color: #0b63ce;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .project-anchor:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 520px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .page-title {
+                font-size: 26px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .profile-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="main-heading" class="page-title">Boi Web Page</h1>
+    <img id="profile-photo" class="profile-image" src="./images/image.png" alt="Boi image">
+
+    <div id="profile" class="profile-card">
+        <p class="info-row">Name: <span class="info-value">Lakshmi Jangid</span></p>
+        <p class="info-row">Father's Name: <span class="info-value">Hariram Jangid</span></p>
+        <p class="info-row">Mother's Name: <span class="info-value">Savitri Jangid</span></p>
+        <p class="info-row">Age: <span class="info-value">17</span></p>
+        <p class="info-row">Address: <span class="info-value">Ramdevra Churu, Rajasthan</span></p>
+        <p class="info-row">My Dream: <span class="info-value">I want to be a Business women and an AI Engineer</span></p>
+
+        <div id="skills" class="section">
+            <h2 class="section-title">Skills & Usage</h2>
+
+            <div class="skill-item">
+                <p class="skill-row">Programming languages: <span class="skill-value">Python, JavaScript</span></p>
+                <p class="skill-row">Usage: <span class="skill-value">Problem-solving, Critical thinking</span></p>
+            </div>
+
+            <div class="skill-item">
+                <p class="skill-row">Web Development: <span class="skill-value">M.E.R.N Stack development</span></p>
+                <p class="skill-row">Usage: <span class="skill-value">Building interactive and responsive web applications</span></p>
+            </div>
+
+            <div class="skill-item">
+                <p class="skill-row">Data Analysis: <span class="skill-value">Pandas, NumPy, Conda</span></p>
+                <p class="skill-row">Usage: <span class="skill-value">Analyzing and interpreting complex data sets</span></p>
+            </div>
+        </div>
+
+        <div id="projects" class="section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-item">
+                <h3 class="project-title">Atal Tinkering Labs</h3>
+                <p class="project-link">
+                    <a class="project-anchor" href="https://www.atlinnovationchuru.com" target="_blank">Visit Atal Tinkering Labs</a>
+                </p>
+            </div>
+
+            <div class="project-item">
+                <h3 class="project-title">Digital Sakhi</h3>
+                <p class="project-link">
+                    <a class="project-anchor" href="https://www.digitalsakhichuru.in" target="_blank">Visit Digital Sakhi</a>
+                </p>
+            </div>
+
+            <div class="project-item">
+                <h3 class="project-title">Library Management System</h3>
+                <p class="project-link">
+                    <a class="project-anchor" href="https://www.libraryinnovationchuru.com" target="_blank">Visit Library Management System</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
